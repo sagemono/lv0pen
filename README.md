@@ -1,6 +1,6 @@
 # lv0pen
 
-Source for the PlayStation 3 boot chain and its isolated SPU modules, rebuilt with the original compilers to the original code.
+Source for the PlayStation 3 boot chain, isolated SPU modules and hypervisor, rebuilt with the original compilers to the original code.
 
 | | Program | Matching |
 |---|---|---|
