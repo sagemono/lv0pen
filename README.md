@@ -5,6 +5,7 @@ Source for the PlayStation 3 boot chain and its isolated SPU modules, rebuilt wi
 | | Program | Matching |
 |---|---|---|
 | `lv0` | lv0 4.93 | 100% |
+| `lv1` | lv1 4.93 (source only) | 4787 / 5819 |
 | `lv0ldr` | bootldr 1.0.0 | 458 / 458 |
 | `lv0ldr2` | lv0ldr.2 3.6.5 | 472 / 474 |
 | `metldr` | metldr | 182 / 182 |

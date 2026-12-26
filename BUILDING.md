@@ -39,6 +39,8 @@ SPU_GCC341_BIN := /path/to/spu/bin
 
 `lv0ldr2` and `metldr2` are lv0ldr.2 and metldr.2, the loaders of firmware 3.60 and later. They share units with `isoldr`, `lv0ldr` (the crypto library), `lv1ldr` and `lv2ldr`. `lv0ldr2`'s build takes the memory test's SPU program (the ELF the loader carries at 0x2A280, which is not in this tree) out of your image. It also compiles libgcc's four 64-bit division functions again until each comes out as the image's code, because that compiler does not always produce the same code for them.
 
+`lv1` is not built by `make` yet: its sources and headers are here to read. They are for the same compiler as `lv0` (`PPU_GCC411_SDK420_BIN`), but some units need flags of their own that are not in this tree. Its count in the README includes the units it shares with `lv0`, whose source is under `lv0/`.
+
 `mc_iso_spu_module`'s code is older than the other modules': it builds with SDK 2.50's compiler, which has no `spu_intrinsics.h` or `spu_mfcio.h` of its own, so its units use `lv1ldr/encdec/sys`'s.
 
 ## lv0's modules
